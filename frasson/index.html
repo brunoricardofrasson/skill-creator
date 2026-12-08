@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobrenome Frasson</title>
+<meta name="claude:search" content="Dossiê genealógico ilustrado sobre o sobrenome italiano Frasson: significado (freixo), origem no Vêneto, mapa esquemático das comunas de origem, distribuição Itália–Brasil, linha do tempo da imigração e um roteiro prático de pesquisa com checklist. Lembra uma árvore genealógica ou um caderno de arquivo de família.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: caloroso e preciso, como um dossiê de família bem guardado; fatos com grau de confiança.
+   IDEA: um freixo (frassino) cujas raízes estão no Vêneto e os galhos chegam ao Brasil.
+   PICTURE: grande árvore em SVG no topo; mapa esquemático do Vêneto; navio na travessia.
+   COLOUR and TYPE: verde-freixo profundo dominante, folha clara de apoio, ouro-ocre como acento; DM Serif Display + Source Sans 3.
+   LAYOUT: faixa verde com título e árvore; seções em coluna com figuras largas; checklist no fim. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbf7,#0f1d16);--ink:light-dark(#14261c,#e7efe8);--mute:light-dark(#4d5f54,#a9bcae);
+--green:light-dark(#24503b,#173a2a);--leaf:light-dark(#e4ede3,#18291f);--gold:#d99a2b;--line:light-dark(#d5dfd5,#2a4034);--card:light-dark(#fff,#142519)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(44px,8vw,88px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+p{max-width:68ch;margin:0 0 1em}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--green);color:#f1f6ef}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(16px,4vw,56px);align-items:center}
+.hero p{color:#d6e4d7;font-size:19px}.hero .k{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:22px}
+.k div b{display:block;font:32px "DM Serif Display",serif;color:var(--gold)}.k div span{font-size:14px;color:#c8d9ca}
+.tree{width:100%;height:auto;display:block}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--leaf);border-bottom:1px solid var(--line);white-space:nowrap}
+nav a{flex:none;padding:10px 14px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}nav a:hover,nav a:focus-visible{background:var(--card);outline:2px solid var(--gold)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.conf{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.hi{background:#2f7a52;color:#fff}.md{background:var(--gold);color:#1d1404}.lo{background:#8a8f8b;color:#fff}
+.alt{background:var(--leaf)}
+.fig{position:relative;min-height:420px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.bars .r{display:grid;grid-template-columns:8em minmax(0,1fr) 5.5em;gap:10px;align-items:center;margin:10px 0}
+.bars .t{height:26px;background:var(--leaf);border-radius:6px;overflow:hidden}.bars .t i{display:block;height:100%;background:var(--green);border-radius:6px}
+.bars .r:nth-child(2) .t i{background:var(--gold)}.bars .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--gold)}.tl li{padding:0 0 22px 22px;position:relative}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.tl b{font:22px "DM Serif Display",serif;display:block}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--mute)}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer;min-height:44px}
+.chk input{width:22px;height:22px;margin-top:3px;accent-color:var(--green);flex:none}.chk input:checked+span{opacity:.55;text-decoration:line-through}
+.prog{height:10px;background:var(--leaf);border-radius:99px;overflow:hidden;margin:10px 0 4px}.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .4s}
+.note{font-size:14px;color:var(--mute)}
+footer{background:var(--green);color:#d6e4d7}footer a{color:#fff}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+@media(max-width:760px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.bars .r{grid-template-columns:6em minmax(0,1fr) 4.5em}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.leafg{animation:sway 7s ease-in-out infinite alternate;transform-origin:300px 330px}@keyframes sway{to{transform:rotate(1.2deg)}}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Frasson</h1>
+    <p>Um sobrenome que nasce de uma árvore. <em>Frasso</em>, no falar do norte da Itália, é o freixo; o sufixo <strong>-on</strong> é a marca registrada dos sobrenomes vênetos. Das planícies entre Pádua e Treviso, a família atravessou o Atlântico e hoje tem quase tantos portadores no Brasil quanto na Itália.</p>
+    <div class="k">
+      <div><b>~3.876</b><span>portadores na Itália</span></div>
+      <div><b>~3.323</b><span>portadores no Brasil</span></div>
+      <div><b>25</b><span>países com registros</span></div>
+    </div>
+  </div>
+  <svg class="tree" viewBox="0 0 600 520" role="img" aria-label="Ilustração de um freixo: raízes marcadas Vêneto, galhos marcados Brasil, Itália e mundo">
+    <defs>
+      <radialGradient id="cg" cx="45%" cy="35%"><stop offset="0" stop-color="#5f9a6f"/><stop offset="1" stop-color="#2c5e40"/></radialGradient>
+      <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#5a4430"/><stop offset=".5" stop-color="#8a6a49"/><stop offset="1" stop-color="#4a3726"/></linearGradient>
+      <circle id="lf" r="46" fill="url(#cg)"/>
+    </defs>
+    <ellipse cx="300" cy="432" rx="230" ry="20" fill="#0d2418" opacity=".45"/>
+    <path d="M300 430 C 250 460 180 470 120 495 M300 430 C 330 465 410 470 480 498 M300 432 C 300 470 290 490 300 515 M300 430 C 270 450 230 490 200 515" stroke="#6d5238" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M276 432 C 282 360 270 300 250 240 L 350 240 C 330 300 318 360 324 432 Z" fill="url(#tg)"/>
+    <path d="M290 300 C 250 260 200 240 150 215 M310 290 C 350 250 410 230 455 205 M300 260 C 300 220 300 180 300 140" stroke="#6d5238" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <g class="leafg">
+      <use href="#lf" x="150" y="200"/><use href="#lf" x="205" y="150"/><use href="#lf" x="265" y="115"/><use href="#lf" x="330" y="108"/>
+      <use href="#lf" x="395" y="140"/><use href="#lf" x="455" y="195"/><use href="#lf" x="215" y="235"/><use href="#lf" x="300" y="185"/>
+      <use href="#lf" x="385" y="230"/><use href="#lf" x="250" y="60" /><use href="#lf" x="345" y="50"/><use href="#lf" x="170" y="105"/><use href="#lf" x="430" y="95"/>
+      <path d="M150 170 a44 44 0 0 1 60 -40" stroke="#9fd0a7" stroke-width="3" fill="none" opacity=".6"/>
+      <path d="M300 20 a44 44 0 0 1 60 10" stroke="#9fd0a7" stroke-width="3" fill="none" opacity=".6"/>
+    </g>
+    <g font-family="Source Sans 3, sans-serif" font-size="17" font-weight="600" fill="#1d1404">
+      <rect x="85" y="190" width="70" height="28" rx="14" fill="#d99a2b"/><text x="120" y="209" text-anchor="middle">Brasil</text>
+      <rect x="450" y="182" width="70" height="28" rx="14" fill="#d99a2b"/><text x="485" y="201" text-anchor="middle">Itália</text>
+      <rect x="262" y="10" width="76" height="28" rx="14" fill="#d99a2b"/><text x="300" y="29" text-anchor="middle">Mundo</text>
+      <rect x="245" y="470" width="110" height="30" rx="15" fill="#f1f6ef"/><text x="300" y="490" text-anchor="middle" fill="#14261c">raízes: Vêneto</text>
+    </g>
+  </svg>
+</div></header>
+
+<nav class="scroll" aria-label="Seções">
+  <a href="#significado">Significado</a><a href="#origem">Origem</a><a href="#distribuicao">Distribuição</a><a href="#travessia">Travessia</a><a href="#pessoas">Pessoas e variantes</a><a href="#pesquisa">Roteiro de pesquisa</a><a href="#fontes">Fontes</a>
+</nav>
+
+<section class="band" id="significado"><div class="wrap two">
+  <div>
+    <h2>Frasson quer dizer “do freixo”</h2>
+    <p>A explicação mais aceita liga o nome a <strong>frasso</strong> (italiano padrão <em>frassino</em>, do latim <em>fraxinus</em>): o freixo, árvore comum nas margens de rios da planície vêneta. É um sobrenome <strong>toponímico</strong>: identificava quem morava junto a um freixal ou vinha de um lugar com esse nome. Uma dissertação da Universidade de Caxias do Sul registra Frasson justamente como “freixal”.</p>
+    <p>O final <strong>-on</strong> é típico do dialeto vêneto, que corta a vogal final (Trevisan, Bressan, Zanon, Bortolon). Ele funciona como aumentativo ou marca de família: “os do freixo”.</p>
+  </div>
+  <div class="card">
+    <h3>O que é bem fundamentado e o que não é</h3>
+    <table class="stack"><thead><tr><th>Afirmação</th><th>Confiança</th></tr></thead><tbody>
+      <tr><td>Origem no Vêneto, província de Pádua</td><td><span class="conf hi">Alta</span></td></tr>
+      <tr><td>Significado ligado ao freixo (frasso)</td><td><span class="conf hi">Alta</span></td></tr>
+      <tr><td>Sufixo -on de padrão vêneto</td><td><span class="conf hi">Alta</span></td></tr>
+      <tr><td>Ramo antigo vindo de Ferrara, com ancestral medieval “Frassus”</td><td><span class="conf md">Média</span></td></tr>
+      <tr><td>Parentesco com Frasso, Frassoni, Frassetto</td><td><span class="conf lo">Não comprovado</span></td></tr>
+    </tbody></table>
+    <p class="note" style="margin-top:10px">A tese de Ferrara vem de um repertório heráldico que cita obra de 1888. Brasões de sobrenome não pertencem a todos os portadores: valem só para a linhagem que os recebeu.</p>
+  </div>
+</div></section>
+
+<section class="band alt" id="origem"><div class="wrap two">
+  <div>
+    <h2>Onde a família se fixou</h2>
+    <p>Os registros reunidos pelo Antenati Italiani concentram os Frasson no <strong>Alto Padovano</strong>, a faixa norte da província de Pádua: <strong>Loreggia, Camposampiero e Borgoricco</strong>. A poucos quilômetros fica <strong>Castelfranco Veneto</strong> (Treviso), onde o nome segue presente até hoje no comércio local.</p>
+    <p>Existe ainda no Vêneto uma pequena localidade chamada <strong>Case Frasson</strong>, com cerca de 61 habitantes: um exemplo vivo de sobrenome que virou nome de lugar (as “casas dos Frasson”).</p>
+    <p>É uma área de pequenas propriedades rurais, exatamente o perfil das famílias que emigraram em massa para o sul do Brasil depois de 1875.</p>
+  </div>
+  <div class="card"><div class="fig" id="mapfig"><svg id="map" role="img" aria-label="Mapa esquemático do Vêneto com Loreggia, Camposampiero e Borgoricco entre Pádua e Castelfranco"></svg></div>
+  <p class="note">Mapa esquemático: posições a partir de latitude e longitude aproximadas, sem contorno de fronteiras.</p></div>
+</div></section>
+
+<section class="band" id="distribuicao"><div class="wrap two">
+  <div>
+    <h2>Quase metade dos Frasson vive no Brasil</h2>
+    <p>As estimativas do Forebears colocam Itália e Brasil praticamente empatados. É um padrão comum entre sobrenomes vênetos: a emigração de 1875 a 1914 levou famílias inteiras, que no Brasil tiveram muitos filhos.</p>
+    <div class="bars" aria-label="Portadores estimados por país">
+      <div class="r"><span>Itália</span><div class="t"><i style="width:100%"></i></div><span class="n">~3.876</span></div>
+      <div class="r"><span>Brasil</span><div class="t"><i style="width:85.7%"></i></div><span class="n">~3.323</span></div>
+    </div>
+    <p class="note">Fonte: Forebears (estimativas). Os demais 23 países do sobrenome.info (como EUA, França, Argentina) têm números bem menores.</p>
+  </div>
+  <div class="card">
+    <h3>Por que os números importam para você</h3>
+    <ul>
+      <li>Com ~3 mil portadores no Brasil, a chance de os Frasson brasileiros descenderem de poucos casais imigrantes é alta. Vale procurar primos em grupos de família.</li>
+      <li>Um sobrenome raro facilita a busca em arquivos: poucos homônimos para separar.</li>
+      <li>Na Itália, o nome segue concentrado no Vêneto, o que reduz o território a pesquisar.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band alt" id="travessia"><div class="wrap two">
+  <div>
+    <h2>A travessia</h2>
+    <ol class="tl">
+      <li><b>1866</b>O Vêneto passa a fazer parte do Reino da Itália. Crise agrícola, impostos e fome pressionam os pequenos lavradores.</li>
+      <li><b>1875</b>Começa a colonização italiana oficial na Serra Gaúcha (Caxias do Sul, Bento Gonçalves, Garibaldi).</li>
+      <li><b>1882–1914</b>Italianos são quase metade de todos os imigrantes recebidos pelo Rio Grande do Sul. Em Santa Catarina predominam vênetos, lombardos e trentinos.</li>
+      <li><b>Séc. XX</b>Filhos e netos migram para o oeste catarinense, o sudoeste do Paraná e o Centro-Oeste.</li>
+      <li><b>2025</b>A Itália restringe a cidadania por descendência (Lei 74/2025): em regra, só para quem tem pai ou avô nascido na Itália. Pedidos anteriores à mudança seguem regras próprias.</li>
+    </ol>
+  </div>
+  <div class="card"><svg viewBox="0 0 400 300" role="img" aria-label="Ilustração de um navio a vapor cruzando o oceano">
+    <rect width="400" height="300" rx="10" fill="#cfe3ea"/>
+    <circle cx="320" cy="70" r="34" fill="#f4d48a"/>
+    <path d="M0 210 Q50 195 100 210 T200 210 T300 210 T400 210 V300 H0Z" fill="#2c5f78"/>
+    <path d="M0 235 Q50 222 100 235 T200 235 T300 235 T400 235 V300 H0Z" fill="#1f4a5f"/>
+    <path d="M70 175 H320 L295 215 H95Z" fill="#2a2a2a"/><path d="M70 175 H320 L316 182 H74Z" fill="#555"/>
+    <rect x="110" y="150" width="180" height="26" fill="#e9e2d0"/><rect x="110" y="150" width="180" height="5" fill="#fff"/>
+    <g fill="#2c5f78"><circle cx="130" cy="163" r="4"/><circle cx="155" cy="163" r="4"/><circle cx="180" cy="163" r="4"/><circle cx="205" cy="163" r="4"/><circle cx="230" cy="163" r="4"/><circle cx="255" cy="163" r="4"/></g>
+    <rect x="165" y="105" width="22" height="46" fill="#b3402a"/><rect x="215" y="105" width="22" height="46" fill="#b3402a"/>
+    <rect x="165" y="105" width="22" height="8" fill="#222"/><rect x="215" y="105" width="22" height="8" fill="#222"/>
+    <path d="M176 100 q-20 -25 5 -45 q25 -15 10 -35" stroke="#888" stroke-width="10" fill="none" opacity=".45" stroke-linecap="round"/>
+    <text x="200" y="285" text-anchor="middle" font-family="DM Serif Display,serif" font-size="20" fill="#f1f6ef">Gênova → Rio de Janeiro → Sul</text>
+  </svg>
+  <p class="note">A maioria dos vênetos embarcava em Gênova; os destinos finais eram as colônias do RS, SC, PR e as fazendas de café de SP e ES.</p></div>
+</div></section>
+
+<section class="band" id="pessoas"><div class="wrap">
+  <h2>Pessoas e nomes da mesma raiz</h2>
+  <div class="grid3">
+    <div class="card"><h3>Joe Frasson</h3><p>Piloto norte-americano da NASCAR, prova de que o nome também chegou aos Estados Unidos.</p></div>
+    <div class="card"><h3>Vinicius Frasson</h3><p>Jogador de futebol ítalo-brasileiro: o retrato da família dividida entre os dois países.</p></div>
+    <div class="card"><h3>Variantes e parentes linguísticos</h3><p><strong>Frasso, Frassoni, Frassetto, Frassinelli, Frassin.</strong> Mesma raiz (freixo), mas cada uma pode ser uma família independente. Só registros provam parentesco.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="pesquisa"><div class="wrap two">
+  <div>
+    <h2>Roteiro para montar sua árvore</h2>
+    <p>Comece pelo que está perto e vá recuando no tempo. Cada etapa libera a próxima: sem o nome da comuna italiana, os arquivos de lá ficam fechados.</p>
+    <div class="prog" aria-hidden="true"><i id="pb"></i></div><p class="note" id="pt">0 de 8 etapas concluídas</p>
+    <p class="note">Seu progresso fica salvo só neste navegador.</p>
+  </div>
+  <div class="card chk" id="chk"></div>
+</div></section>
+
+<section class="band" id="fontes"><div class="wrap">
+  <h2>Fontes consultadas</h2>
+  <p class="note">Contagens de portadores são estimativas de sites de genealogia. Use-as como pista, não como prova.</p>
+  <ul>
+    <li><a href="https://forebears.io/pt/surnames/frasson">Forebears: Frasson</a> (distribuição por país)</li>
+    <li><a href="https://www.antenati-italiani.org/en/surnames/7253-frasson">Antenati Italiani: sobrenome Frasson</a> (Loreggia, Camposampiero, Borgoricco)</li>
+    <li><a href="https://www.ancestry.com/last-name-meaning/frasson">Ancestry: significado de Frasson</a></li>
+    <li><a href="https://sobrenome.info/sobrenome-frasson">sobrenome.info: Frasson em 25 países</a></li>
+    <li><a href="https://www.heraldrysinstitute.com/lang/en/cognomi/Frasson/idc/882703">Heraldrys Institute: hipótese de Ferrara</a></li>
+    <li><a href="https://repositorio.ucs.br/xmlui/bitstream/handle/11338/1381/Dissertacao%20Patricia%20Peroni.pdf?sequence=1&amp;isAllowed=y">UCS: dissertação sobre sobrenomes toponímicos</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Frasson">Wikipedia: Frasson</a></li>
+    <li><a href="https://bamwor.com/en/countries/italy/cities/case-frasson">Case Frasson (localidade)</a></li>
+    <li><a href="https://antenati.cultura.gov.it/archivio/state-archives-of-padova-2/?lang=en">Portale Antenati: Arquivo de Estado de Pádua</a></li>
+    <li><a href="https://www.familysearch.org/en/search/collection/1946877">FamilySearch: registro civil de Pádua 1871–1929</a></li>
+    <li><a href="https://ucs.br/educs/arquivo/ebook/imigracao-e-emigracao-balanco-historiografico-no-sul-do-brasil">UCS: imigração no sul do Brasil</a></li>
+  </ul>
+</div></section>
+
+<footer class="band"><div class="wrap"><p>As ilustrações desta página são desenhos, não fotografias históricas. Fotos de época estão nos acervos do Portale Antenati e dos museus de imigração do RS e de SC.</p></div></footer>
+
+<script>{
+const steps=[
+ ["Entreviste os mais velhos","Nomes completos, datas e cidades dos avós e bisavós. Pergunte se alguém sabe a 'cidade na Itália'."],
+ ["Reúna certidões brasileiras","Nascimento, casamento e óbito do imigrante e dos filhos. A certidão de óbito costuma dizer a cidade de origem."],
+ ["Ache o registro de chegada","Listas de navios e hospedarias (Arquivo Nacional, Arquivo Público do RS, Memorial do Imigrante em SP)."],
+ ["Consulte livros paroquiais no Brasil","Batismos e casamentos nas igrejas das colônias trazem nomes dos pais e comuna italiana."],
+ ["Identifique a comuna","Confirme se é Loreggia, Camposampiero, Borgoricco ou outra. Sem isso, a pesquisa na Itália trava."],
+ ["Pesquise no Portale Antenati","Registro civil de Pádua de 1806–1815 e de 1871 em diante, digitalizado e gratuito."],
+ ["Escreva à paróquia italiana","Para antes de 1806, os registros estão nos livros da paróquia ou na diocese de Pádua/Treviso."],
+ ["Organize a árvore","FamilySearch (gratuito) ou MyHeritage; um teste de DNA ajuda a achar primos Frasson."]];
+const box=document.getElementById('chk');let saved={};
+try{saved=JSON.parse(localStorage.getItem('frasson-steps')||'{}')}catch(e){}
+box.innerHTML=steps.map((s,i)=>`<label><input type="checkbox" id="st${i}" ${saved[i]?'checked':''}><span><strong>${s[0]}</strong><br><span class="note">${s[1]}</span></span></label>`).join('');
+const upd=()=>{const n=box.querySelectorAll('input:checked').length;document.getElementById('pb').style.width=(n/steps.length*100)+'%';document.getElementById('pt').textContent=n+' de '+steps.length+' etapas concluídas'};
+box.addEventListener('change',e=>{saved[e.target.id.slice(2)]=e.target.checked;try{localStorage.setItem('frasson-steps',JSON.stringify(saved))}catch(err){}upd()});upd();
+
+const pts=[["Pádua",45.41,11.88,1],["Treviso",45.67,12.24,1],["Veneza",45.44,12.33,1],["Vicenza",45.55,11.55,1],["Verona",45.44,10.99,1],["Belluno",46.14,12.22,1],["Rovigo",45.07,11.79,1],["Ferrara",44.84,11.62,2],["Castelfranco",45.67,11.93,3],["Loreggia",45.60,11.95,4],["Camposampiero",45.57,11.93,4],["Borgoricco",45.53,11.94,4]];
+const s=document.getElementById('map');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const small=W<420;
+ const x=l=>(l-10.8)/(12.7-10.8)*(W-40)+20,y=a=>(46.3-a)/(46.3-44.7)*(H-40)+20;
+ const core=['Castelfranco','Loreggia','Camposampiero','Borgoricco'];
+ let o=`<rect width="${W}" height="${H}" fill="var(--leaf)" rx="10"/>`;
+ o+=`<path d="M${x(12.25)} ${y(45.55)} Q${x(12.6)} ${y(45.5)} ${x(12.7)} ${y(45.6)} L${x(12.7)} ${y(44.7)} L${x(12.35)} ${y(44.7)} Q${x(12.2)} ${y(45.1)} ${x(12.25)} ${y(45.55)}Z" fill="#8fbfd0" opacity=".7"/>`;
+ o+=`<text x="${x(12.5)}" y="${y(45.1)}" font-size="13" fill="#2c5f78" text-anchor="middle">Adriático</text>`;
+ o+=`<ellipse cx="${x(11.94)}" cy="${y(45.6)}" rx="${small?34:48}" ry="${small?30:42}" fill="#d99a2b" opacity=".22"/>`;
+ pts.forEach(p=>{const X=x(p[2]),Y=y(p[1]),t=p[3];const r=t===4?7:t===1?5:6;const f=t===4?'#d99a2b':t===2?'#8a8f8b':'var(--green)';
+  o+=`<circle cx="${X}" cy="${Y}" r="${r}" fill="${f}" stroke="var(--card)" stroke-width="2"/>`;
+  const ci=core.indexOf(p[0]);
+  if(ci>=0){const lx=x(11.94)-(small?40:70),ly=y(45.6)-(small?70:86)+ci*20;o+=`<path d="M${X} ${Y} L${lx+4} ${ly-4}" stroke="currentColor" stroke-width="1" opacity=".5"/><text x="${lx}" y="${ly}" text-anchor="end" font-size="${t===4?14:13}" font-weight="${t===4?700:400}" fill="currentColor">${p[0]}</text>`;return}
+  const vz=p[0]==='Vicenza';o+=`<text x="${vz?X:X+9}" y="${vz?Y+19:Y+4}" text-anchor="${vz?'middle':'start'}" font-size="13" fill="currentColor">${p[0]}${t===2?' (hipótese)':''}</text>`});
+ o+=`<g font-size="12"><circle cx="24" cy="${H-22}" r="6" fill="#d99a2b"/><text x="36" y="${H-18}" fill="currentColor">Núcleo Frasson</text><circle cx="${small?24:150}" cy="${small?H-40:H-22}" r="5" fill="var(--green)"/><text x="${small?36:162}" y="${small?H-36:H-18}" fill="currentColor">Capitais de província</text></g>`;
+ s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}</script>
+</body>
+</html>
